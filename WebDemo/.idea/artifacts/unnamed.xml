@@ -1,0 +1,16 @@
+<component name="ArtifactManager">
+  <artifact type="exploded-ear" name="unnamed">
+    <output-path>$PROJECT_DIR$/out/artifacts/unnamed</output-path>
+    <root id="root">
+      <element id="directory" name="WebDemo.war">
+        <element id="artifact" artifact-name="WebDemo:war exploded" />
+      </element>
+      <element id="directory" name="lib">
+        <element id="archive" name="WebDemo.jar">
+          <element id="module-output" name="WebDemo" />
+        </element>
+        <element id="file-copy" path="D:/DOWNLOADS/mysql-connector-j-9.5.0/mysql-connector-j-9.5.0.jar" />
+      </element>
+    </root>
+  </artifact>
+</component>

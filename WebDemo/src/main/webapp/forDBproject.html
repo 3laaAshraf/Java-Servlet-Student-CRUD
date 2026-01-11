@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Bootstrap Navbar Fix</title>
+
+    <!-- Load Bootstrap CSS (this file exists in your project) -->
+    <link href="css/bootstrap.css" rel="stylesheet">
+
+    <!-- Load Bootstrap Theme (exists) -->
+    <link href="css/bootstrap-theme.css" rel="stylesheet">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="light">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">Student DB</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarColor01" aria-controls="navbarColor01" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarColor01">
+            <ul class="navbar-nav me-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="webDemo/studentDB/View_Servlet" style="font-weight: bold;">View Students</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="studentDB/AddStudent.html" style="font-weight: bold;">Add student</a>
+                </li>
+
+
+
+            </ul>
+
+        </div>
+    </div>
+</nav>
+
+<!-- Add margin so navbar doesn't cover the content -->
+<div class="container" style="margin-top: 80px;">
+
+    <h1>Student DB</h1>
+    <p class="lead">
+        Welcome to Simple StudentDB System 😊.
+    </p>
+
+</div>
+
+<!-- jQuery from CDN -->
+<script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+
+<!-- Load Bootstrap JS (ONLY THIS FILE EXISTS in your project!) -->
+<script src="js/bootstrap.js"></script>
+
+</body>
+</html>
